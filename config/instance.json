@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "approved_commit": null,
+  "resources": {
+    "datastore": "RESOURCE_DATASTORE",
+    "calendars": [
+      "RESOURCE_CALENDAR"
+    ],
+    "projects": "RESOURCE_PROJECTS",
+    "register": "RESOURCE_REGISTER"
+  },
+  "settings": {
+    "morning": "MORNING_WINDOW",
+    "evening": "EVENING_WINDOW",
+    "week_start": "Sunday",
+    "weekly_review": "REVIEW_WINDOW",
+    "finishers": 3,
+    "adoption_days": 30,
+    "personal_reference": null,
+    "priority": null,
+    "destination": null,
+    "cadence": null,
+    "monitor_window": null,
+    "threshold": null,
+    "alerts": false
+  }
+}

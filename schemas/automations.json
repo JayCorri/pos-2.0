@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "POS-02": {
+      "type": "object",
+      "properties": {
+        "prompt": {
+          "const": "docs/bootstrap.rst"
+        },
+        "directory": {
+          "const": "docs/workflows.rst"
+        },
+        "enabled": {
+          "const": false
+        }
+      },
+      "required": [
+        "prompt",
+        "directory",
+        "enabled"
+      ],
+      "additionalProperties": false
+    },
+    "Watchdog": {
+      "type": "object",
+      "properties": {
+        "prompt": {
+          "const": "docs/bootstrap.rst"
+        },
+        "directory": {
+          "const": "docs/workflows.rst"
+        },
+        "enabled": {
+          "const": false
+        }
+      },
+      "required": [
+        "prompt",
+        "directory",
+        "enabled"
+      ],
+      "additionalProperties": false
+    },
+    "Source Code Auditor": {
+      "type": "object",
+      "properties": {
+        "prompt": {
+          "const": "docs/bootstrap.rst"
+        },
+        "directory": {
+          "const": "docs/workflows.rst"
+        },
+        "enabled": {
+          "const": false
+        }
+      },
+      "required": [
+        "prompt",
+        "directory",
+        "enabled"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "POS-02",
+    "Watchdog",
+    "Source Code Auditor"
+  ],
+  "additionalProperties": false
+}

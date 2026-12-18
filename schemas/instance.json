@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "approved_commit": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "resources": {
+      "type": "object",
+      "properties": {
+        "datastore": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^RESOURCE_[A-Z_]+$"
+        },
+        "calendars": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^RESOURCE_[A-Z_]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "projects": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^RESOURCE_[A-Z_]+$"
+        },
+        "register": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^RESOURCE_[A-Z_]+$"
+        }
+      },
+      "required": [
+        "datastore",
+        "calendars",
+        "projects",
+        "register"
+      ],
+      "additionalProperties": false
+    },
+    "settings": {
+      "type": "object",
+      "properties": {
+        "morning": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evening": {
+          "type": "string",
+          "minLength": 1
+        },
+        "week_start": {
+          "type": "string",
+          "minLength": 1
+        },
+        "weekly_review": {
+          "type": "string",
+          "minLength": 1
+        },
+        "finishers": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "adoption_days": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "personal_reference": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "priority": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^RESOURCE_[A-Z_]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "destination": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^RESOURCE_[A-Z_]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cadence": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "monitor_window": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "threshold": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "alerts": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "morning",
+        "evening",
+        "week_start",
+        "weekly_review",
+        "finishers",
+        "adoption_days",
+        "personal_reference",
+        "priority",
+        "destination",
+        "cadence",
+        "monitor_window",
+        "threshold",
+        "alerts"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "approved_commit",
+    "resources",
+    "settings"
+  ],
+  "additionalProperties": false
+}

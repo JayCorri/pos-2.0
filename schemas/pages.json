@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "Daily": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "objectives",
+          "sessions",
+          "tasks",
+          "allocations",
+          "executions"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "Weekly": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "objectives",
+          "sessions",
+          "tasks",
+          "allocations",
+          "executions"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "Strategy": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "objectives",
+          "sessions",
+          "tasks",
+          "allocations",
+          "executions"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "Performance": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "objectives",
+          "sessions",
+          "tasks",
+          "allocations",
+          "executions"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "Success Log": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "objectives",
+          "sessions",
+          "tasks",
+          "allocations",
+          "executions"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    }
+  },
+  "required": [
+    "Daily",
+    "Weekly",
+    "Strategy",
+    "Performance",
+    "Success Log"
+  ],
+  "additionalProperties": false
+}

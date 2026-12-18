@@ -1,0 +1,17 @@
+{
+  "POS-02": {
+    "prompt": "docs/bootstrap.rst",
+    "directory": "docs/workflows.rst",
+    "enabled": false
+  },
+  "Watchdog": {
+    "prompt": "docs/bootstrap.rst",
+    "directory": "docs/workflows.rst",
+    "enabled": false
+  },
+  "Source Code Auditor": {
+    "prompt": "docs/bootstrap.rst",
+    "directory": "docs/workflows.rst",
+    "enabled": false
+  }
+}
