@@ -8,7 +8,7 @@ commit. Record owner-selected deployment commit privately. Never follow a
 moving branch automatically.
 
 Manual bootstrap for existing installations
-------------------------------------------
+---------------------------------------------
 
 #. Review legacy assets read-only in private. Inventory stale prompts and
    views, missing estimates and actuals, incomplete calendar access and
