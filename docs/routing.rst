@@ -12,6 +12,11 @@ Submission directly to its designated conversation constitutes intake unless
 otherwise specified. The existing ``\pos capture`` mode in any conversation
 follows this same procedure. No new command or numeric planner ID is required.
 The project checkpoint command ``\cp`` remains independent.
+Watchdog is not a Routing Planner delegate. It monitors the current accepted
+schedule and sends execution/motivational reminders under :doc:`calendar`.
+The Routing Planner directs new tasks, schedules, plans, correspondence and
+other supplied inputs to their responsible managing workflow; it does not
+assume Watchdog's ongoing schedule monitoring or notification duties.
 
 Intake and reconciliation
 -------------------------

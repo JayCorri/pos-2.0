@@ -44,4 +44,6 @@ Routing Planner chat
    boundaries. Report evidence and unavailable handoffs.
 Automation
    For <registry key> verify <approved commit> and follow Operational route
-   in docs/bootstrap.rst. Report observed scope, coverage and handoffs.
+   in docs/bootstrap.rst. Report observed scope, coverage and role-specific
+   results. Watchdog follows docs/calendar.rst for current schedule reminders
+   and motivation, not shared intake or managing-chat handoffs.

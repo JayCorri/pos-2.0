@@ -4,7 +4,9 @@ POS-DEC-001 | Decision registry
 The following functional policy is accepted for inclusion in Source Code:
 :doc:`routing` centralizes intake and correspondence disposition while
 preserving existing functional authority, capture scope and checkpoint
-independence. This is a system design decision, not deployment approval.
+independence. Watchdog is independently responsible for monitoring the current
+schedule, reminders and motivation; it does not route new inputs to managing
+workflows. These are system design decisions, not deployment approval.
 
 All numbered entries below are open, owned by the instance owner, with no supersession.
 Record approval evidence and replacement ID on resolution. Keep instance

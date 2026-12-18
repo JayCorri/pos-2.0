@@ -43,7 +43,9 @@ portable Lakehouse analytics and private static or authenticated dashboards
 if plan limits require them. No public embedding, provisioning or spending.
 
 Routing follow-on: reconcile deployed planner/capture and correspondence
-starters, weekly preparation and Watchdog against :doc:`routing` during
-commissioning. Verify shared-record handoff and authorization. Review typed
+starters and weekly preparation against :doc:`routing` during commissioning.
+Verify shared-record handoff and authorization. Independently reconcile
+Watchdog against :doc:`calendar` for current-schedule reminders and motivation,
+not new-input routing. Review typed
 routing metadata and migration if existing task context is insufficient;
 no live schema change or automation activation is implied.

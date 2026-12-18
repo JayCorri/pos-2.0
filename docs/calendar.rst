@@ -27,14 +27,23 @@ without awarding unsupported success.
 Watchdog
 --------
 
-Within approved windows iterate over planning evidence and each configured
-authority. Report source freshness and partial, unavailable or unknown access.
+Watchdog is an execution-support and motivation service. Within approved
+windows, monitor the currently accepted schedule, its current and upcoming
+activities and planning checkpoints across configured authorities. Send
+permitted timely notifications reminding the owner of the planned task,
+upcoming transition or review, encouraging focus, discipline and intentional
+use of time. Keep reminders grounded in the current accepted plan; respect
+protected activities, notification settings and recovery. Deduplicate by
+issue, occurrence and state. Report source freshness and partial, unavailable
+or unknown access; lack of execution evidence is not proof of nonadherence.
 Confirm a missed review only after deadline and complete evidence checks.
-Flag material deviations and impending commitments promptly per thresholds.
-Deduplicate by issue, occurrence and state before any permitted alert.
-Offer next action and route to POS-07. For actionable intake use :doc:`routing`
-through shared records or a targeted handoff within existing grants. Run
-completion alone proves no coverage.
-No guaranteed delivery, continuous surveillance or required interruptions.
-Remain read-only. Optional reminder maintenance requires separate documented
-owner scope, native provenance and the full shared write procedure.
+For verified material deviations, offer an appropriate next action or suggest
+that the owner invoke POS-07 for recovery. Do not classify, capture or route
+new tasks, schedules, plans or other incoming information to managing chats;
+that is the distinct :doc:`routing` service. Do not accept or revise plans.
+Run completion alone proves no coverage. No guaranteed delivery, continuous
+surveillance or required mid-activity interruptions.
+Remain read-only with respect to schedules and task records; permitted
+notification delivery is distinct from mutating a native calendar reminder.
+Optional reminder maintenance remains a separate open decision requiring
+explicit owner scope, native provenance and the full shared write procedure.

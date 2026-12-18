@@ -51,8 +51,9 @@ service has no new explicit trigger or independent planning authority.
      - Horizon review, plans and actuals
      - :doc:`performance` for qualified metrics
    * - Watchdog
-     - Configured window, calendars and reviews
-     - :doc:`calendar` for coverage and recovery report
+     - Configured window, currently accepted schedule and planning checkpoints
+     - :doc:`calendar` for schedule reminders, motivation, and coverage or
+       recovery guidance; not intake or cross-workflow routing
    * - Source Code Auditor
      - On request, source and register
      - :doc:`auditor` for component findings

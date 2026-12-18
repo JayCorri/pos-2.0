@@ -57,5 +57,12 @@ Routing contract acceptance cases (manual, synthetic)
   evidence is not counted again in review. Checkpoint writes still require
   the independent explicit checkpoint command.
 
+* Boundary case: Watchdog receives current accepted schedule evidence and
+  sends an authorized reminder with task or transition and motivational
+  guidance, without changing plans or routing new work. A newly supplied
+  obligation goes through the Routing Planner, not Watchdog. With incomplete
+  current schedule evidence, Watchdog reports degraded coverage and never
+  claims actual execution or sends a misleading task reminder.
+
 These cases are commissioning checks, not evidence of live execution, and
 do not require a new routing datastore.
