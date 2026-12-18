@@ -1,7 +1,7 @@
 POS 2.0 foundational implementation brief
 ==========================================
 
-:Status: Requirements handoff; implementation and release acceptance pending
+:Status: Historical requirements handoff. See docs/index.rst for canonical sources. Acceptance pending.
 :Audience: Maintainers and implementation agents
 
 Purpose and scope

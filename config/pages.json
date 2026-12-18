@@ -1,0 +1,27 @@
+{
+  "Daily": [
+    "sessions",
+    "allocations",
+    "tasks"
+  ],
+  "Weekly": [
+    "objectives",
+    "sessions",
+    "allocations",
+    "executions"
+  ],
+  "Strategy": [
+    "objectives"
+  ],
+  "Performance": [
+    "objectives",
+    "sessions",
+    "tasks",
+    "allocations",
+    "executions"
+  ],
+  "Success Log": [
+    "executions",
+    "objectives"
+  ]
+}

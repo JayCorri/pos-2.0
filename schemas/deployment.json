@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private component inspection",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["component", "approved", "latest", "intended", "observed", "findings", "pending"],
+  "properties": {
+    "component": {"type": "string", "minLength": 1},
+    "approved": {"$ref": "#/$defs/commit"},
+    "latest": {"$ref": "#/$defs/optionalCommit"},
+    "intended": {"$ref": "#/$defs/settings"},
+    "observed": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["applied", "settings", "task_id", "checked_at", "evidence", "coverage"],
+      "properties": {
+        "applied": {"$ref": "#/$defs/optionalCommit"},
+        "settings": {"anyOf": [{"$ref": "#/$defs/settings"}, {"type": "null"}]},
+        "task_id": {"type": ["string", "null"]},
+        "checked_at": {"type": "string", "format": "date-time"},
+        "evidence": {"type": ["string", "null"], "minLength": 1},
+        "coverage": {"type": ["string", "null"]}
+      }
+    },
+    "findings": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": {"enum": ["verified current", "outdated", "configuration drift", "unreachable/unknown", "not applicable", "blocked"]}
+    },
+    "pending": {"type": "array", "items": {"type": "string"}}
+  },
+  "$defs": {
+    "commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+    "optionalCommit": {"anyOf": [{"$ref": "#/$defs/commit"}, {"type": "null"}]},
+    "settings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "prompt", "schedule", "permissions", "fingerprint"],
+      "properties": {
+        "source": {"type": "string"},
+        "prompt": {"type": ["string", "null"]},
+        "schedule": {"type": ["string", "null"]},
+        "permissions": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "fingerprint": {"type": ["string", "null"], "minLength": 1}
+      }
+    }
+  }
+}

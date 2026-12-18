@@ -1,0 +1,38 @@
+{
+  "objectives": [{
+    "id": "goal", "source": "board", "source_key": "box",
+    "period": "sample", "horizon": "weekly", "parent": null,
+    "description": "Build model", "criteria": "Model stands", "status": "accepted",
+    "finisher": true, "classification": null, "evidence": null
+  }],
+  "sessions": [{
+    "id": "day", "source": "planner", "source_key": "brief",
+    "date": "2030-01-01", "mode": "daily", "period": "sample",
+    "status": "accepted", "original": "Build model", "previous": null,
+    "outcomes": null, "carryovers": null, "board": null
+  }],
+  "tasks": [{
+    "id": "build", "source": "planner", "source_key": "item",
+    "captured": "2030-01-01T08:00:00Z", "known": null, "deadline": null,
+    "description": "Assemble base", "certainty": "confirmed", "dependencies": [],
+    "preparation_min": null, "travel_min": null, "criteria": "Base stands",
+    "status": "partial", "project": null, "original_min": 45, "current_min": 50,
+    "remaining_min": 20, "evidence": null, "event": null
+  }],
+  "allocations": [{
+    "id": "block", "source": "planner", "source_key": "slot",
+    "task": "build", "session": "day", "objective": "goal",
+    "start": "2030-01-01T10:00:00+01:00", "end": "2030-01-01T10:00:00Z",
+    "allocated_min": 60, "revision": 1, "previous": null, "reason": null,
+    "state": "accepted", "alternative": false, "event": null
+  }],
+  "executions": [{
+    "id": "attempt", "source": "observation", "source_key": "first",
+    "task": "build", "session": "day", "outcome": "partial",
+    "start": "2030-01-01T09:00:00Z", "end": "2030-01-01T09:30:00Z",
+    "effort_min": 30, "quality": "measured", "elapsed_min": 30,
+    "waiting_min": null, "unattended_min": null, "deviation": null,
+    "classification": null, "unplanned": false, "learning": null,
+    "expectations": null, "deliverables": null, "exceptions": null, "evidence": null
+  }]
+}

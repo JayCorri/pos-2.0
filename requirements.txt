@@ -1,0 +1,2 @@
+Sphinx==8.2.3
+jsonschema[format]==4.25.1
