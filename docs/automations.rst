@@ -14,3 +14,7 @@ scheduled owners. Suspend reliance pending reconciliation.
 
 .. literalinclude:: ../config/automations.json
    :language: json
+
+Use schemas/automations.json for the disabled public catalog and
+schemas/deployment.json for the private intended and observed entry per role.
+Link each inspection to restricted run evidence including last run time.

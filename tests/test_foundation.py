@@ -52,6 +52,22 @@ class Foundation(unittest.TestCase):
         with self.assertRaises(ValidationError):
             validate("automations", cfg)
 
+    def test_current_requires_direct_evidence(self):
+        settings = dict(source="docs/calendar.rst", prompt="docs/bootstrap.rst",
+                        schedule=None, permissions=["read"], fingerprint="sample")
+        observed = dict(applied="a" * 40, settings=settings.copy(), task_id=None,
+                        checked_at="2030-01-01T10:00:00Z", evidence=None, coverage="full")
+        entry = dict(component="Watchdog", approved="a" * 40, latest="b" * 40,
+                     intended=settings, observed=observed, pending=[],
+                     findings=["verified current"])
+        with self.assertRaisesRegex(ValueError, "missing evidence"):
+            validate("deployment", entry)
+        observed["evidence"] = "synthetic inspection"
+        validate("deployment", entry)
+        observed["settings"]["fingerprint"] = "changed"
+        with self.assertRaisesRegex(ValueError, "configuration drift"):
+            validate("deployment", entry)
+
     def test_privacy(self):
         for path, body in [("file", "-" * 5 + "BEGIN PRIVATE KEY"), ("private/file", ""), ("file", "ghp_" + "x" * 30)]:
             with self.assertRaises(ValueError):

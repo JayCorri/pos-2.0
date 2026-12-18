@@ -20,3 +20,8 @@ matching evidence and passing relevant checks against approved source.
 Self-report is insufficient. A newer available revision alone does not
 invalidate a verified approved installation. Optional periodic summaries
 await approval. Apply separately via :doc:`release` and verify by readback.
+
+Use schemas/deployment.json for each private inspection, including automation
+observations. Use null for inaccessible settings. Order grants consistently
+before comparison. The offline validator rejects unsupported current claims.
+It cannot authenticate an observation or verify that tests actually ran.

@@ -25,6 +25,12 @@ def validate(name, data):
         for field in ("priority", "destination"):
             value = data["settings"][field]
             require(value is None or value in data["resources"]["calendars"], field)
+    if name == "deployment" and "verified current" in data["findings"]:
+        observed = data["observed"]
+        require(len(data["findings"]) == 1, "conflicting findings")
+        require(observed["applied"] == data["approved"], "revision mismatch")
+        require(observed["evidence"] and observed["coverage"], "missing evidence")
+        require(observed["settings"] == data["intended"], "configuration drift")
     if name != "records":
         return
     for table, rows in data.items():
