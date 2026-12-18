@@ -14,8 +14,12 @@ Shared write procedure
 #. Read native state, schema, approved commit, object version, stable key,
    prior values and target scope. Check minimum rights and dependencies.
 #. Present a field diff, impacts, retry key and repair plan. Require explicit
-   owner approval covering exactly this operation. Recheck version and scope
-   immediately before committing. Stop on conflict.
+   owner approval covering exactly this operation, except narrow, previously
+   authorized recording of supplied intake items under :doc:`routing` (including
+   tentative facts marked as such). Capture authorization is not plan approval,
+   authority to send correspondence, external calendar mutation or a grant to
+   make consequential changes. Recheck version and scope immediately before
+   committing. Stop on conflict.
 #. Commit once per target and key. Read back native identity, fields,
    relations and resulting dashboard filters. On uncertain outcome query
    by key before retrying. Retry only a confirmed absence idempotently.

@@ -35,10 +35,19 @@ Planning cycle
   coverage and obstacles via :doc:`performance`. Separate strategy shifts
   from execution failures. Record learning, remaining effort and next-week
   inputs. Add evidenced wins to the cumulative Success Log.
-* Capture — immediately check for existing task or appointment by key and
-  context. Link instead of duplicating. Where authorized record source,
-  certainty, supplied times, deadlines, preparation and travel. Mark uncertain
-  fields tentative and leave missing timing null.
+* Capture — follow :doc:`routing` in any conversation. Reconcile supplied
+  commitments with existing records, classify confirmation and authorization,
+  assign execution disposition and route to the owner. Capture where authorized;
+  leave uncertain details tentative. Capture is not an accepted allocation.
+
+Routed items are ordinary planning inputs, not a parallel queue. Daily consumes
+near-term items and reconciles deadlines, commitments and dependencies before
+proposing the next plan. Weekly reconciles routed items and carryovers against
+Finishers, priority and capacity. Friday review checks evidenced outcomes,
+unresolved handoffs and learning without revising original criteria. Monthly,
+quarterly and annual workflows consume routed milestones, decisions and
+strategic dependencies at the applicable horizon. Performance uses confirmed
+estimates and actual observations, not capture as evidence of execution.
 
 Weekly through quarterly reviews extract repeated procedures as SOP candidates
 and coordinated tactics as TTPs referencing SOPs. Identify delegation and

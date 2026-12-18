@@ -6,7 +6,9 @@ Each row assigns one functional owner. Read only the named inputs through
 roles. Outputs are drafts until :doc:`administration` permits a write.
 Keep input coverage, resulting keys and acceptance or readback evidence
 privately. On failure use the manual fallback in :doc:`bootstrap`.
-Explicit modes use the names below after ``\pos``. Control roles are separate.
+Explicit modes use the named planning modes after ``\pos``. Control roles
+are separate. Direct Routing Planner submissions are intake by default; that
+service has no new explicit trigger or independent planning authority.
 
 .. list-table::
    :header-rows: 1
@@ -35,9 +37,13 @@ Explicit modes use the names below after ``\pos``. Control roles are separate.
    * - POS-06 annual
      - Year boundary, annual results
      - :doc:`planning` for accepted Battleboard
+   * - Routing Planner (cross-functional)
+     - Direct submission, external-to-planning inputs, correspondence or capture
+     - :doc:`routing` for reconciled identity, disposition, functional handoff
+       and verified persistence or reported gap
    * - Capture
-     - On receipt, supplied commitment
-     - :doc:`planning` for unique capture key
+     - Any conversation, explicit capture or supplied commitment
+     - :doc:`routing` for the same classification and reconciliation policy
    * - POS-07 Contingency
      - Disruption, active plan
      - :doc:`calendar` for linked revision

@@ -23,7 +23,8 @@ Manual bootstrap for existing installations
    paper. List field changes, unsupported steps, backups and reversal.
    Obtain scope approval and apply :doc:`administration` per target.
    Stop on discrepancy and reconcile before continuing.
-#. Install :doc:`bootstrap` starters manually. Verify with :doc:`auditor`
+#. Install :doc:`bootstrap` starters manually, including the Routing Planner
+   and shared :doc:`routing` instructions. Verify with :doc:`auditor`
    and :doc:`verification`. Require owner acceptance before activation.
    Keep evidence private. After roughly 30 days review usage, friction,
    planning adherence, capture, estimates, outcomes and recovery.
@@ -40,3 +41,9 @@ fingerprint inspection, automated provisioning, migration, public installer,
 scheduler and live controls remain deferred. Auxiliary work separately covers
 portable Lakehouse analytics and private static or authenticated dashboards
 if plan limits require them. No public embedding, provisioning or spending.
+
+Routing follow-on: reconcile deployed planner/capture and correspondence
+starters, weekly preparation and Watchdog against :doc:`routing` during
+commissioning. Verify shared-record handoff and authorization. Review typed
+routing metadata and migration if existing task context is insufficient;
+no live schema change or automation activation is implied.

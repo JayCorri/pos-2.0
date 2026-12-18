@@ -11,6 +11,9 @@ deployment commit. Private Notion is the initial operational record and mobile
 UI. Its root links the approved commit and views. Native calendars own events,
 project systems own checkpoints. Boards and dashboards project those records.
 See :doc:`resources` for resolution.
+The :doc:`routing` service is the default cross-functional intake for inputs
+outside designated planning conversations; it reconciles and routes through
+existing authorities without a separate ledger or independent plan approval.
 
 Keep bindings, account and tenant IDs, credentials, schedules, priorities,
 decisions about an instance, observations, checkpoints and audit evidence

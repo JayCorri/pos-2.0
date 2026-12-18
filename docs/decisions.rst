@@ -1,7 +1,12 @@
 POS-DEC-001 | Decision registry
 ===============================
 
-All entries below are open, owned by the instance owner, with no supersession.
+The following functional policy is accepted for inclusion in Source Code:
+:doc:`routing` centralizes intake and correspondence disposition while
+preserving existing functional authority, capture scope and checkpoint
+independence. This is a system design decision, not deployment approval.
+
+All numbered entries below are open, owned by the instance owner, with no supersession.
 Record approval evidence and replacement ID on resolution. Keep instance
 answers private. Each row names rationale, prerequisite and verification.
 

@@ -12,6 +12,7 @@ bootstrap_requirements.rst to its controlling source. IDs persist across moves.
    administration
    workflows
    planning
+   routing
    calendar
    resources
    automations

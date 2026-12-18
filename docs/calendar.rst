@@ -19,8 +19,8 @@ account, scope, event and occurrence keys and field readback through
 POS-07 contingency
 ------------------
 
-On disruption protect commitments and recovery, recalculate capacity and
-salvage feasible work. Submit a linked revision for acceptance. Preserve
+On disruption, including urgent items from :doc:`routing`, protect commitments
+and recovery, recalculate capacity and salvage feasible work. Submit a linked revision for acceptance. Preserve
 baseline, reason, review time and lessons. Label learning days honestly
 without awarding unsupported success.
 
@@ -32,7 +32,9 @@ authority. Report source freshness and partial, unavailable or unknown access.
 Confirm a missed review only after deadline and complete evidence checks.
 Flag material deviations and impending commitments promptly per thresholds.
 Deduplicate by issue, occurrence and state before any permitted alert.
-Offer next action and route to POS-07. Run completion alone proves no coverage.
+Offer next action and route to POS-07. For actionable intake use :doc:`routing`
+through shared records or a targeted handoff within existing grants. Run
+completion alone proves no coverage.
 No guaranteed delivery, continuous surveillance or required interruptions.
 Remain read-only. Optional reminder maintenance requires separate documented
 owner scope, native provenance and the full shared write procedure.

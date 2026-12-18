@@ -17,6 +17,11 @@ Sessions
 Tasks
    Captured commitments and dependencies. Preserve first accepted estimate.
    Update current forecast and remaining effort separately across sessions.
+   Apply :doc:`routing` for source classification, functional ownership and
+   disposition. Keep proposed estimate distinct from accepted original/current
+   values. Until structured metadata is supported, preserve disposition, owner,
+   horizon, confirmation/authorization and handoff in the canonical task's
+   private context or notes, not a new table or an execution observation.
 Allocations
    Planned intervals from accepted scheduling. Link replacements to prior
    rows with reason. Exclude superseded or alternative blocks from current
